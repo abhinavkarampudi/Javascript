@@ -164,10 +164,171 @@ body {
     transition: 0.3s;
 }
 
-/* Footer */
-footer {
-    background-color: #8b2e20;
-    color: white;
+/* SOCIAL MEDIA SECTION */
+
+.social-section {
+    padding: 65px 8%;
     text-align: center;
-    padding: 22px;
+    background: #fff8ef;
+}
+
+.social-section h2 {
+    font-size: 35px;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.social-section>p {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.social-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.social-card {
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #333;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.social-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.social-icon {
+    font-size: 42px;
+}
+
+.social-card h3 {
+    margin: 15px 0 10px;
+    font-size: 22px;
+}
+
+.social-card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.social-link {
+    display: inline-block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #e67e22;
+}
+
+.instagram {
+    border-top: 5px solid #e1306c;
+}
+
+.facebook {
+    border-top: 5px solid #1877f2;
+}
+
+.youtube {
+    border-top: 5px solid #ff0000;
+}
+
+.twitter {
+    border-top: 5px solid #333;
+}
+
+
+/* FOOTER SECTION */
+
+.main-footer {
+    background: #292929;
+    color: white;
+    padding: 55px 8% 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 35px;
+}
+
+.footer-container h2 {
+    color: #ffb347;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.footer-container h3 {
+    color: #ffb347;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.footer-about p {
+    color: #ccc;
+    line-height: 1.8;
+    max-width: 350px;
+}
+
+.footer-links a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ffb347;
+    padding-left: 6px;
+}
+
+.footer-contact p {
+    color: #ccc;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.footer-bottom {
+    border-top: 1px solid #555;
+    padding-top: 22px;
+    text-align: center;
+    color: #bbb;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .social-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .social-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .social-section h2 {
+        font-size: 28px;
+    }
 }
